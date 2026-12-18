@@ -1,6 +1,6 @@
 """Small world model: grid, robots and tasks.
 
-Cells are numbered 1..rows*cols row by row (as in lab 3 and the lecture).
+Cells are numbered 1..rows*cols row by row.
 """
 
 from collections import deque
